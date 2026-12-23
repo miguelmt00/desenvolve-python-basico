@@ -1,0 +1,3 @@
+admin|1234|Administrador do Atelie|gerente
+ana|1234|Ana Oliveira|funcionario
+carlos|1234|Carlos Souza|funcionario
